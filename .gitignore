@@ -1,0 +1,6 @@
+logs/
+data/_tmp_*.parquet
+data/synthea/*.csv
+__pycache__/
+*.pyc
+.env
